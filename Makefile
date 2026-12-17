@@ -149,7 +149,7 @@ RELEASE_HOST_TOOLS=docker git perl curl
 # from there and neither clones nor deletes it. Otherwise it clones DEVOPS_ACCOUNT_GIT_URL into
 # DEVOPS_ACCOUNT_CLONE_DIR and deletes that clone again before `make release` starts.
 DEVOPS_ACCOUNT_GIT=ondewo-devops-accounts
-DEVOPS_ACCOUNT_GIT_URL?=git@bitbucket.org:ondewo/${DEVOPS_ACCOUNT_GIT}.git
+DEVOPS_ACCOUNT_GIT_URL?=git@ssh.bitbucket.org:ondewo/${DEVOPS_ACCOUNT_GIT}.git
 DEVOPS_ACCOUNT_CLONE_DIR?=./${DEVOPS_ACCOUNT_GIT}
 # release_preflight and release_verify are also run STANDALONE by ondewo-sip-api's release driver,
 # with nothing but an absolute DEVOPS_ACCOUNT_DIR in the environment. This shell prefix fills every

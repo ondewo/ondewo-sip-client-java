@@ -613,7 +613,7 @@ command line, from a clone outside this checkout that is deleted right after it 
 
 ```bash
 accounts=$(mktemp -d)
-git clone -q --depth 1 git@bitbucket.org:ondewo/ondewo-devops-accounts.git "$accounts"
+git clone -q --depth 1 git@ssh.bitbucket.org:ondewo/ondewo-devops-accounts.git "$accounts"
 (
   set -a; eval "$(grep -hE '^GITHUB_GH_TOKEN=' "$accounts/account_github.env")"; set +a
   rm -rf "$accounts"
